@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [1844-replace-all-digits-with-characters](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 ## Two Pointers
 |  |
