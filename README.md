@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0268-missing-number) |
+| [2262-total-appeal-of-a-string](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3731-find-missing-elements) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [1844-replace-all-digits-with-characters](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [2262-total-appeal-of-a-string](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
@@ -168,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [2262-total-appeal-of-a-string](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
 ## Memoization
 |  |
 | ------- |
