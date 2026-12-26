@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 ## Hash Table
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -187,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0832-flipping-an-image) |
 | [1260-shift-2d-grid](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3842-toggle-light-bulbs](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -218,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
