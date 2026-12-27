@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0064-minimum-path-sum) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0078-subsets) |
 ## Bracket Sequences
 |  |
@@ -422,4 +424,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0523-continuous-subarray-sum) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Thallapaka-Suryateja/leetcode-solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
